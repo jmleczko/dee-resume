@@ -8,7 +8,7 @@ Scroll-driven profile site served as static assets from a Cloudflare Worker.
 - Respects `prefers-reduced-motion`.
 
 ## Deploy
-Connected to Cloudflare Workers Builds: every push to `main` deploys.
+Live at https://deedragon.j2creations.com. Connected to Cloudflare Workers Builds: every push to `main` deploys.
 Manual: `npm install && npx wrangler deploy`.
 
 ## Phase 2
