@@ -1,0 +1,14 @@
+name = "dee-resume"
+account_id = "126434c7fe59c58004452ad422c89916"
+compatibility_date = "2025-01-15"
+
+# Custom domain — uncomment once the hostname is decided. j2creations.com is a
+# zone on this account, so wrangler provisions the DNS record + cert.
+# routes = [
+#   { pattern = "dee.j2creations.com", custom_domain = true }
+# ]
+
+# Static site. Phase 2 adds `main = "src/index.js"` for the contact form
+# (POST /api/contact -> send_email binding to her verified Gmail).
+[assets]
+directory = "./public"
